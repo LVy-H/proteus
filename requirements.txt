@@ -1,0 +1,8 @@
+gymnasium>=0.29.0
+lief>=0.13.0
+numpy
+pefile
+scikit-learn
+lightgbm
+torch
+capstone
